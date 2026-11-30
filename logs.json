@@ -1049,6 +1049,10 @@
             "/stickers/:param./:param"
         ],
         [
+            "ACTIVITY_TRACE_GRANT",
+            "/activities/trace-grant"
+        ],
+        [
             "ACTIVITY_JOIN_INSTANCE",
             "/activities/applications/:param/activity-instances/:param/join"
         ],

@@ -2,9 +2,9 @@
 
 | Covered | 518 |
 |---------|------------|
-| Missing | 403 |
+| Missing | 404 |
 ## Missing routes
-total: 403
+total: 404
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -268,6 +268,7 @@ total: 403
 - [ ] **PARTNERS_APPLY**: `/partners/apply`
 - [ ] **STORE_DIRECTORY_LAYOUT_STICKER_PACKS**: `/sticker-packs/directory-v2/:param`
 - [ ] **STICKER_ASSET**: `/stickers/:param./:param`
+- [ ] **ACTIVITY_TRACE_GRANT**: `/activities/trace-grant`
 - [ ] **ACTIVITY_JOIN_INSTANCE**: `/activities/applications/:param/activity-instances/:param/join`
 - [ ] **ACTIVITIES_TRUSTED_LINKS**: `/applications/:param/trusted-links/check`
 - [ ] **APPLICATION_PROXY_TICKET**: `/applications/:param/proxy-tickets`
