@@ -2,9 +2,9 @@
 
 | Covered | 518 |
 |---------|------------|
-| Missing | 404 |
+| Missing | 405 |
 ## Missing routes
-total: 404
+total: 405
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -399,6 +399,7 @@ total: 404
 - [ ] **GUILD_ROOM_OBJECT_UPDATE**: `/guilds/:param/rooms/:param/objects/:param/update`
 - [ ] **GUILD_ROOM_OBJECT_DELETE**: `/guilds/:param/rooms/:param/objects/:param`
 - [ ] **CONJURE_PROJECTS**: `/conjure/projects`
+- [ ] **CONJURE_USER_PROJECTS**: `/conjure/users/@me/projects`
 - [ ] **CONJURE_PROJECT**: `/conjure/projects/:param`
 - [ ] **CONJURE_PROJECT_UNPUBLISH**: `/conjure/projects/:param/unpublish`
 - [ ] **CONJURE_PROJECT_LIMIT**: `/conjure/project-limit`

@@ -1573,6 +1573,10 @@
             "/conjure/projects"
         ],
         [
+            "CONJURE_USER_PROJECTS",
+            "/conjure/users/@me/projects"
+        ],
+        [
             "CONJURE_PROJECT",
             "/conjure/projects/:param"
         ],
