@@ -2,9 +2,9 @@
 
 | Covered | 518 |
 |---------|------------|
-| Missing | 405 |
+| Missing | 404 |
 ## Missing routes
-total: 405
+total: 404
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -180,7 +180,6 @@ total: 405
 - [ ] **BILLING_STRIPE_PAYMENT_INTENTS**: `/users/@me/billing/stripe/payment-intents/payments/:param`
 - [ ] **BILLING_STRIPE_PAYMENT_INTENTS_VIA_ID**: `/users/@me/billing/stripe/payment-intents/:param`
 - [ ] **BILLING_STANDALONE_CHECKOUT_LOGIN_HANDOFF**: `/:param/billing/premium/subscribe/login-handoff?handoff_key=:param&handoff_token=:param&destination=:param`
-- [ ] **BILLING_PERKS_RELEVANCE**: `/users/@me/billing/perks-relevance`
 - [ ] **BILLING_APPLY_APPLE_RECEIPT**: `/billing/apple/apply-receipt`
 - [ ] **BILLING_APPLE_SUBSCRIPTION**: `/billing/apple/subscriptions/:param`
 - [ ] **BILLING_GENERATE_APPLE_TRIAL_OFFER_SIGNATURE**: `/users/@me/billing/apple/trial-offer-signature`

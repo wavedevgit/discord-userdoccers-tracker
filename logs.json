@@ -697,10 +697,6 @@
             "/:param/billing/premium/subscribe/login-handoff?handoff_key=:param&handoff_token=:param&destination=:param"
         ],
         [
-            "BILLING_PERKS_RELEVANCE",
-            "/users/@me/billing/perks-relevance"
-        ],
-        [
             "BILLING_APPLY_APPLE_RECEIPT",
             "/billing/apple/apply-receipt"
         ],
