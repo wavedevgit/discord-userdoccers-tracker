@@ -2,9 +2,9 @@
 
 | Covered | 518 |
 |---------|------------|
-| Missing | 404 |
+| Missing | 405 |
 ## Missing routes
-total: 404
+total: 405
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -385,6 +385,7 @@ total: 404
 - [ ] **QUESTS_APP_STORE_METADATA**: `/quests/appstore-metadata`
 - [ ] **GAME_ANNOUNCEMENTS_LATEST**: `/games/announcements/latest`
 - [ ] **GAME_ORGANIZATION**: `/guilds/:param/game-organizations`
+- [ ] **GAME_ORGANIZATIONS**: `/game-organizations`
 - [ ] **LINKABLE_GAME_ORGANIZATIONS**: `/game-organizations/linkable/@me/:param`
 - [ ] **GAME_ORGANIZATION_INVITES**: `/game-organizations/:param/:param/invites`
 - [ ] **GAME_ORGANIZATION_INVITE**: `/game-organization-invites/:param`
