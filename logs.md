@@ -2,9 +2,9 @@
 
 | Covered | 518 |
 |---------|------------|
-| Missing | 405 |
+| Missing | 406 |
 ## Missing routes
-total: 405
+total: 406
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -386,6 +386,7 @@ total: 405
 - [ ] **GAME_ANNOUNCEMENTS_LATEST**: `/games/announcements/latest`
 - [ ] **GAME_ORGANIZATION**: `/guilds/:param/game-organizations`
 - [ ] **GAME_ORGANIZATIONS**: `/game-organizations`
+- [ ] **GAME_ORGANIZATION_LINK**: `/game-organizations/:param`
 - [ ] **LINKABLE_GAME_ORGANIZATIONS**: `/game-organizations/linkable/@me/:param`
 - [ ] **GAME_ORGANIZATION_INVITES**: `/game-organizations/:param/:param/invites`
 - [ ] **GAME_ORGANIZATION_INVITE**: `/game-organization-invites/:param`

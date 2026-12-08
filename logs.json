@@ -1521,6 +1521,10 @@
             "/game-organizations"
         ],
         [
+            "GAME_ORGANIZATION_LINK",
+            "/game-organizations/:param"
+        ],
+        [
             "LINKABLE_GAME_ORGANIZATIONS",
             "/game-organizations/linkable/@me/:param"
         ],
