@@ -1,10 +1,10 @@
 # Results
 
-| Covered | 518 |
+| Covered | 517 |
 |---------|------------|
-| Missing | 406 |
+| Missing | 407 |
 ## Missing routes
-total: 406
+total: 407
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -348,6 +348,7 @@ total: 406
 - [ ] **ORBS_ARCADE_CLAIM_REWARDS**: `/orbs-arcade/games/:param/rewards/claim`
 - [ ] **ORBS_ARCADE_RESET_GAME**: `/orbs-arcade/games/:param/reset`
 - [ ] **ORBS_ARCADE_GAME_ENROLLMENT**: `/orbs-arcade/games/:param/enrollment`
+- [ ] **QUESTS_IN_PLATFORM_CHECK**: `/quests/:param/in-platform/check`
 - [ ] **DISMISSIBLE_CONTENT_ARBITRATE**: `/dismissible-content/arbitrate`
 - [ ] **ADS_IOS_ATTRIBUTION_SIGN_PAYLOAD**: `/ads/ios-attributions/sign-payload`
 - [ ] **QUEST_EARNED_DECISION**: `/quests/earned-decision?quest_ids=:param&content=:param`
@@ -414,7 +415,7 @@ total: 406
 - [ ] **GUILD_SPACE_BANNER**: `/guild-space/:param/banner/:param./:param`
 
 ## Covered routes
-total: 518
+total: 517
 
 - [x] **USER**: `/users/:param`
 - [x] **USER_RELATIONSHIPS**: `/users/:param/relationships`
@@ -923,7 +924,6 @@ total: 518
 - [x] **CHECKOUT_RECOVERY**: `/users/@me/billing/checkout-recovery`
 - [x] **VOICE_PUBLIC_KEYS**: `/voice/public-keys`
 - [x] **VOICE_MATCH_PUBLIC_KEY**: `/voice/:param/match-public-key`
-- [x] **VIRTUAL_CURRENCY_SKU_REDEEM**: `/virtual-currency/skus/:param/redeem`
 - [x] **VIRTUAL_CURRENCY_USER_BALANCE**: `/users/@me/virtual-currency/balance`
 - [x] **IGNORE_USER**: `/users/@me/relationships/:param/ignore`
 - [x] **APEX_EXPERIMENTS_METADATA**: `/apex/experiments/metadata`
