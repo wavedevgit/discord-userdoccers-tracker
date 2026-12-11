@@ -2,9 +2,9 @@
 
 | Covered | 517 |
 |---------|------------|
-| Missing | 407 |
+| Missing | 405 |
 ## Missing routes
-total: 407
+total: 405
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -407,8 +407,6 @@ total: 407
 - [ ] **CONJURE_PROJECT_LIMIT**: `/conjure/project-limit`
 - [ ] **CONJURE_PROJECT_WS_TICKET**: `/conjure/projects/:param/ws-ticket`
 - [ ] **CONJURE_PROJECT_REMIX_TICKET**: `/conjure/projects/:param/remix-ticket`
-- [ ] **CONJURE_PROJECT_PUBLISH**: `/conjure/projects/:param/publish`
-- [ ] **CONJURE_PROJECT_PUBLISH_PREVIEW**: `/conjure/projects/:param/publish-preview`
 - [ ] **CONJURE_PROJECT_PREVIEW_DM**: `/conjure/projects/:param/preview-dm`
 - [ ] **CONJURE_APPLICATION_CHANNELS**: `/conjure/applications/:param/channels`
 - [ ] **GUILD_SPACE_IMAGE_TEXT_WIDGET_IMAGE**: `/guild-space/:param/image-text-widget/:param/:param./:param`
