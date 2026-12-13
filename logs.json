@@ -1597,6 +1597,10 @@
             "/conjure/project-limit"
         ],
         [
+            "CONJURE_MODEL_SETTINGS",
+            "/conjure/model-settings"
+        ],
+        [
             "CONJURE_PROJECT_WS_TICKET",
             "/conjure/projects/:param/ws-ticket"
         ],
