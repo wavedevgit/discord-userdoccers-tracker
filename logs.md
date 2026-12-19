@@ -2,9 +2,9 @@
 
 | Covered | 517 |
 |---------|------------|
-| Missing | 406 |
+| Missing | 400 |
 ## Missing routes
-total: 406
+total: 400
 
 - [ ] **USER_BADGES**: `/users/:param/badges`
 - [ ] **USER_BADGE**: `/users/:param/badges/:param`
@@ -394,12 +394,6 @@ total: 406
 - [ ] **GAME_ORGANIZATION_INVITE_JOIN**: `/game-organization-invites/:param/join`
 - [ ] **GAME_ORGANIZATION_INVITE_CHARACTERS**: `/game-organization-invites/:param/characters`
 - [ ] **GAME_ORGANIZATIONS_INVITABLE**: `/game-organizations/invitable/@me`
-- [ ] **GUILD_ROOM**: `/guilds/:param/rooms/:param`
-- [ ] **GUILD_ROOM_CONNECT**: `/guilds/:param/rooms/:param/connect`
-- [ ] **GUILD_ROOM_UPDATE**: `/guilds/:param/rooms/:param/update`
-- [ ] **GUILD_ROOM_OBJECT_CREATE**: `/guilds/:param/rooms/:param/objects`
-- [ ] **GUILD_ROOM_OBJECT_UPDATE**: `/guilds/:param/rooms/:param/objects/:param/update`
-- [ ] **GUILD_ROOM_OBJECT_DELETE**: `/guilds/:param/rooms/:param/objects/:param`
 - [ ] **CONJURE_PROJECTS**: `/conjure/projects`
 - [ ] **CONJURE_USER_PROJECTS**: `/conjure/users/@me/projects`
 - [ ] **CONJURE_PROJECT**: `/conjure/projects/:param`
